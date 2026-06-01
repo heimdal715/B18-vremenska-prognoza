@@ -1,0 +1,31 @@
+﻿@model prognoza1.Models.prognoza
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div>
+    <h2>vremenska prognoza</h2>
+
+    @using (Html.BeginForm("Index", "Prognoza", FormMethod.Post))
+    {
+        <label>izaberi mesto</label><br />
+       // @Html.DropDownList("Mesto",(SelectList)ViewBag.mesta)
+        @Html.DropDownList("Mesto", ViewBag.mesta as SelectList, "-- izaberi --")
+
+        <input type="submit" value="prikazi" />
+    }
+
+    @if(Model != null)
+    {
+        <strong>Mesto:</strong>
+        <strong>@Model.Mesto</strong>
+        <br />
+          <strong>naziv Mesta:</strong>
+        <strong>@Model.NazivMesta</strong>
+        <br />
+        <strong>max temperatura:</strong>
+        <strong>@Model.MaxTemperatura</strong>
+        
+    }
+    <br /><img  src="@Url.Content("~/content/vpslika.jpg")"/>
+</div>

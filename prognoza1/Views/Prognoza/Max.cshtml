@@ -1,0 +1,29 @@
+﻿
+   
+@model IEnumerable<prognoza1.Models.prognoza>
+
+@{
+    ViewBag.Title = "max";
+}
+<div class="container">
+    <h2>MaxTemperature</h2>
+    <table class="tabela">
+        <thead>
+            <tr>
+                <th>Mesto</th>
+                <th>Naziv Mesta</th>
+                <th>maskimalne temperature</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var item in Model)
+            {
+                <tr>
+                    <td>@item.Mesto</td>
+                    <td>@item.NazivMesta</td>
+                    <td>@item.MaxTemperatura</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

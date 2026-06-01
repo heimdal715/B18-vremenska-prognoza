@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<prognoze>
+
+	<Prognoza>
+		<Mesto>001</Mesto>
+		<NazivMesta>Ниш</NazivMesta>
+		<MinTemperatura>0</MinTemperatura>
+		<MaxTemperatura>10</MaxTemperatura>
+		<Vreme>Ведро</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>002</Mesto>
+		<NazivMesta>Београд</NazivMesta>
+		<MinTemperatura>-1</MinTemperatura>
+		<MaxTemperatura>7</MaxTemperatura>
+		<Vreme>Киша</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>003</Mesto>
+		<NazivMesta>Копаоник</NazivMesta>
+		<MinTemperatura>-5</MinTemperatura>
+		<MaxTemperatura>0</MaxTemperatura>
+		<Vreme>Снег</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>004</Mesto>
+		<NazivMesta>Младеновац</NazivMesta>
+		<MinTemperatura>25</MinTemperatura>
+		<MaxTemperatura>30</MaxTemperatura>
+		<Vreme>Сунчано</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>005</Mesto>
+		<NazivMesta>Нови Сад</NazivMesta>
+		<MinTemperatura>1</MinTemperatura>
+		<MaxTemperatura>9</MaxTemperatura>
+		<Vreme>Облачно</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>006</Mesto>
+		<NazivMesta>Крагујевац</NazivMesta>
+		<MinTemperatura>-2</MinTemperatura>
+		<MaxTemperatura>8</MaxTemperatura>
+		<Vreme>Магла</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>007</Mesto>
+		<NazivMesta>Ужице</NazivMesta>
+		<MinTemperatura>-3</MinTemperatura>
+		<MaxTemperatura>6</MaxTemperatura>
+		<Vreme>Слаба киша</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>008</Mesto>
+		<NazivMesta>Суботица</NazivMesta>
+		<MinTemperatura>-1</MinTemperatura>
+		<MaxTemperatura>8</MaxTemperatura>
+		<Vreme>Облачно</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>009</Mesto>
+		<NazivMesta>Чачак</NazivMesta>
+		<MinTemperatura>2</MinTemperatura>
+		<MaxTemperatura>11</MaxTemperatura>
+		<Vreme>Сунчано</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>010</Mesto>
+		<NazivMesta>Зајечар</NazivMesta>
+		<MinTemperatura>-4</MinTemperatura>
+		<MaxTemperatura>5</MaxTemperatura>
+		<Vreme>Снег</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>011</Mesto>
+		<NazivMesta>Лесковац</NazivMesta>
+		<MinTemperatura>3</MinTemperatura>
+		<MaxTemperatura>14</MaxTemperatura>
+		<Vreme>Ведро</Vreme>
+	</Prognoza>
+
+	<Prognoza>
+		<Mesto>012</Mesto>
+		<NazivMesta>Ваљево</NazivMesta>
+		<MinTemperatura>0</MinTemperatura>
+		<MaxTemperatura>9</MaxTemperatura>
+		<Vreme>Киша</Vreme>
+	</Prognoza>
+
+</prognoze>
