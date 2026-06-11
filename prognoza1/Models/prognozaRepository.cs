@@ -11,6 +11,7 @@ namespace prognoza1.Models
     {
         public static List<prognoza> UcitajPrognoze()
         {
+            //string putanja = HttpContext.Current.Server.MapPath("~/App_Data/podaci.xml"); AKO OVO DOLE NE RADI ONDA OVO TREBA
             string putanja = Path.Combine(Directory.GetCurrentDirectory(), "App_Data", "podaci.xml");
             XDocument dokument= XDocument.Load(putanja);
 
